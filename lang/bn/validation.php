@@ -1,0 +1,57 @@
+<?php
+
+return [
+    'accepted' => ':attribute গ্রহণ করতে হবে।',
+    'alpha_num' => ':attribute-এ শুধু অক্ষর ও সংখ্যা থাকতে পারবে।',
+    'array' => ':attribute অবশ্যই একটি তালিকা হতে হবে।',
+    'boolean' => ':attribute অবশ্যই হ্যাঁ বা না হতে হবে।',
+    'confirmed' => ':attribute নিশ্চিতকরণ মিলছে না।',
+    'date' => ':attribute একটি সঠিক তারিখ নয়।',
+    'decimal' => ':attribute-এ :decimal দশমিক ঘর থাকতে হবে।',
+    'email' => ':attribute একটি সঠিক ইমেইল ঠিকানা হতে হবে।',
+    'enum' => 'বাছাই করা :attribute সঠিক নয়।',
+    'exists' => 'বাছাই করা :attribute সঠিক নয়।',
+    'integer' => ':attribute অবশ্যই একটি পূর্ণসংখ্যা হতে হবে।',
+    'max' => [
+        'array' => ':attribute-এ :max-টির বেশি আইটেম থাকতে পারবে না।',
+        'numeric' => ':attribute :max-এর বেশি হতে পারবে না।',
+        'string' => ':attribute :max অক্ষরের বেশি হতে পারবে না।',
+    ],
+    'min' => [
+        'array' => ':attribute-এ কমপক্ষে :min-টি আইটেম থাকতে হবে।',
+        'numeric' => ':attribute কমপক্ষে :min হতে হবে।',
+        'string' => ':attribute কমপক্ষে :min অক্ষরের হতে হবে।',
+    ],
+    'numeric' => ':attribute অবশ্যই একটি সংখ্যা হতে হবে।',
+    'password' => [
+        'letters' => ':attribute-এ কমপক্ষে একটি অক্ষর থাকতে হবে।',
+        'mixed' => ':attribute-এ বড় ও ছোট হাতের অক্ষর থাকতে হবে।',
+        'numbers' => ':attribute-এ কমপক্ষে একটি সংখ্যা থাকতে হবে।',
+        'symbols' => ':attribute-এ কমপক্ষে একটি চিহ্ন থাকতে হবে।',
+        'uncompromised' => 'এই :attribute একটি ডাটা ফাঁসে পাওয়া গেছে। অন্য :attribute দিন।',
+    ],
+    'regex' => ':attribute-এর ফরম্যাট সঠিক নয়।',
+    'required' => ':attribute দিতে হবে।',
+    'required_without' => ':values না থাকলে :attribute দিতে হবে।',
+    'string' => ':attribute অবশ্যই লেখা হতে হবে।',
+    'unique' => 'এই :attribute আগেই ব্যবহার করা হয়েছে।',
+    'url' => ':attribute একটি সঠিক URL হতে হবে।',
+
+    'custom' => [],
+
+    'attributes' => [
+        'name' => 'নাম',
+        'business_name' => 'ব্যবসার নাম',
+        'email' => 'ইমেইল',
+        'password' => 'পাসওয়ার্ড',
+        'plan_id' => 'প্ল্যান',
+        'gateway' => 'গেটওয়ে',
+        'number' => 'নম্বর',
+        'label' => 'লেবেল',
+        'trx_id' => 'TrxID',
+        'note' => 'নোট',
+        'sms_message_id' => 'SMS',
+        'status' => 'স্ট্যাটাস',
+        'search' => 'সার্চ',
+    ],
+];

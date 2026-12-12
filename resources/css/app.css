@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: 'Instrument Sans', 'Hind Siliguri', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-bangla: 'Hind Siliguri', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-brand-50: #eef7ff;
+    --color-brand-100: #d9edff;
+    --color-brand-300: #8cc4ff;
+    --color-brand-400: #4fa3f7;
+    --color-brand-500: #1f7ae0;
+    --color-brand-600: #1663bd;
+    --color-brand-700: #124f96;
+    --color-brand-900: #0c2c52;
+}
+
+@layer base {
+    html:lang(bn) body {
+        font-family: var(--font-bangla);
+    }
+
+    html {
+        color-scheme: light;
+    }
+
+    html.dark {
+        color-scheme: dark;
+    }
+}
+
+@layer components {
+    .form-field {
+        @apply block w-full rounded-lg border-0 bg-white px-3 py-2 text-slate-900 ring-1 ring-slate-300 focus:ring-2 focus:ring-brand-500 dark:bg-slate-800 dark:text-slate-100 dark:ring-slate-700;
+    }
+}
